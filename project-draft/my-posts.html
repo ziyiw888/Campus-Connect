@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<!--
+AI DISCLOSURE:
+This HTML file's overall page structure and section layout were initially scaffolded with ChatGPT.
+I reviewed, edited, and integrated the code into the project, including content, accessibility attributes, and asset paths.
+Date: 2026-02-01
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CampusConnect | My Posts</title>
+    <link rel="icon" href="favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body class="page-home">
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <nav class="cc-navbar">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a class="cc-brand" href="index.html">CampusConnect</a>
+            <ul class="nav cc-tabs">
+                <li class="nav-item"><a class="nav-link cc-tab" href="browse.html"><span class="bi bi-search" aria-hidden="true"></span> Browse</a></li>
+                <li class="nav-item"><a class="nav-link cc-tab" href="post.html"><span class="bi bi-sticky-fill" aria-hidden="true"></span> Post</a></li>
+                <li class="nav-item"><a class="nav-link cc-tab" href="messages.html"><span class="bi bi-chat-fill" aria-hidden="true"></span> Messages</a></li>
+                <li class="nav-item"><a class="nav-link cc-tab active" href="my-posts.html"><span class="bi bi-stickies-fill" aria-hidden="true"></span> My Posts</a></li>
+                <li class="nav-item"><a class="nav-link cc-tab" href="find_friends.html"><span class="bi bi-search-heart" aria-hidden="true"></span> Discover</a></li>
+                <li class="nav-item"><a class="nav-link cc-tab" href="friends_tab.html"><span class="bi bi-people-fill" aria-hidden="true"></span> Friends</a></li>
+                <li class="nav-item"><a class="nav-link cc-tab" href="sign-in.html"><span class="bi bi-box-arrow-in-right" aria-hidden="true"></span> Sign In</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main" class="page">
+      <div class="container">
+        <header class="page-head">
+          <h1 class="page-title">My Posts</h1>
+          <p class="page-subtitle">Manage your listings (static buttons for Draft 1).</p>
+        </header>
+
+        <section class="cards" aria-label="My listings">
+          <article class="card">
+            <div class="card-top">
+              <h2 class="card-title">INFO 340 — Need Frontend teammate</h2>
+              <span class="pill">Active</span>
+            </div>
+            <p class="card-meta">Posted: Jan 28 • Contact: UW Email</p>
+            <p class="card-text">
+              Looking for someone who can help build the static mockup and keep design consistent.
+            </p>
+            <div class="card-actions">
+              <button class="btn btn-outline btn-small" type="button" aria-label="Edit listing">
+                Edit
+              </button>
+              <button class="btn btn-ghost btn-small" type="button" aria-label="Delete listing">
+                Delete
+              </button>
+            </div>
+          </article>
+
+          <article class="card card-empty">
+            <h2 class="card-title">No more listings yet</h2>
+            <p class="card-text">Create a new post to recruit teammates.</p>
+            <a class="btn btn-primary btn-small" href="post.html">Post a Listing</a>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p class="footer-text">© 2026 CampusConnect</p>
+        <p class="footer-text"><a href="index.html">Home</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

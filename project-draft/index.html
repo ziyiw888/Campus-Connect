@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<!--
+AI DISCLOSURE:
+This HTML file's overall page structure and section layout were initially scaffolded with ChatGPT.
+I reviewed, edited, and integrated the code into the project, including content, accessibility attributes, and asset paths.
+Date: 2026-02-01
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta
+      name="description"
+      content="CampusConnect helps UW students find project teammates by course, skills, time, and goals.">
+    <meta name="author" content="Ziyi Wang">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CampusConnect | Find Project Teammates Faster</title>
+    <link rel="icon" href="favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body class="page-home">
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <nav class="cc-navbar">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a class="cc-brand" href="index.html">CampusConnect</a>
+            <ul class="nav cc-tabs">
+                <li class="nav-item"><a class="nav-link cc-tab" href="browse.html"><span class="bi bi-search" aria-hidden="true"></span> Browse</a></li>
+                <li class="nav-item"><a class="nav-link cc-tab" href="post.html"><span class="bi bi-sticky-fill" aria-hidden="true"></span> Post</a></li>
+                <li class="nav-item"><a class="nav-link cc-tab" href="messages.html"><span class="bi bi-chat-fill" aria-hidden="true"></span> Messages</a></li>
+                <li class="nav-item"><a class="nav-link cc-tab" href="my-posts.html"><span class="bi bi-stickies-fill" aria-hidden="true"></span> My Posts</a></li>
+                <li class="nav-item"><a class="nav-link cc-tab" href="find_friends.html"><span class="bi bi-search-heart" aria-hidden="true"></span> Discover</a></li>
+                <li class="nav-item"><a class="nav-link cc-tab" href="friends_tab.html"><span class="bi bi-people-fill" aria-hidden="true"></span> Friends</a></li>
+                <li class="nav-item"><a class="nav-link cc-tab" href="sign-in.html"><span class="bi bi-box-arrow-in-right" aria-hidden="true"></span> Sign In</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-inner">
+          <h1 class="hero-title">Find Project Teammates Faster</h1>
+          <p class="hero-subtitle">
+            Match by course, skills, time, and goals. Connect with UW students who
+            share your project vision.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-outline" href="webApp/browse.html">Browse Listings</a>
+            <a class="btn btn-outline" href="webApp/post.html">Post a Listing</a>
+          </div>
+
+          <section class="filter-card" aria-label="Search filters">
+            <form class="filter-form" action="webApp/browse.html" method="get">
+              <div class="field">
+                <label for="course">Course</label>
+                <select id="course" name="course">
+                  <option selected>All Courses</option>
+                  <option>INFO 340</option>
+                  <option>CSE 154</option>
+                  <option>INFO 370</option>
+                  <option>INFO 441</option>
+                  <option>HCDE 318</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="role">Role</label>
+                <select id="role" name="role">
+                  <option selected>Any Role</option>
+                  <option>Frontend</option>
+                  <option>Backend</option>
+                  <option>Designer</option>
+                  <option>Data/ML</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="availability">Availability</label>
+                <select id="availability" name="availability">
+                  <option selected>Anytime</option>
+                  <option>Weekdays</option>
+                  <option>Weekends</option>
+                  <option>Evenings</option>
+                </select>
+              </div>
+
+              <div class="field field-button">
+                <span class="sr-only">Search</span>
+                <button class="btn btn-search" type="submit" aria-label="Search listings">
+                  <span class="icon" aria-hidden="true">🔍</span>
+                  Search
+                </button>
+              </div>
+            </form>
+          </section>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="container">
+          <div class="feature-grid" role="list">
+            <article class="feature" role="listitem">
+              <div class="feature-icon">
+                <img src="img/icon-search.svg" alt="logo">
+              </div>
+              <h2 class="feature-title">Search &amp; Filter</h2>
+              <p class="feature-text">
+                Find teammates by course, skills, availability, and project needs with
+                powerful filters.
+              </p>
+            </article>
+
+            <article class="feature" role="listitem">
+              <div class="feature-icon feature-icon-gold">
+                <img src="img/icon-post.svg" alt="">
+              </div>
+              <h2 class="feature-title">Post &amp; Manage</h2>
+              <p class="feature-text">
+                Create detailed listings describing your project needs or showcase your
+                skills to join teams.
+              </p>
+            </article>
+
+            <article class="feature" role="listitem">
+              <div class="feature-icon feature-icon-lav">
+                <img src="img/icon-shield.svg" alt="">
+              </div>
+              <h2 class="feature-title">Contact Safely</h2>
+              <p class="feature-text">
+                Connect through UW email or Discord. Control what information you share
+                with potential teammates.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="container cta-inner">
+          <h2 class="cta-title">Ready to Find Your Perfect Team?</h2>
+          <p class="cta-text">
+            Join hundreds of UW students already using CampusConnect to form successful
+            project teams.
+          </p>
+          <a class="btn btn-primary" href="webApp/sign-in.html">Get Started</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p class="footer-text">© 2026 CampusConnect • Built for INFO 340</p>
+        <p class="footer-text">
+          Contact: <a href="mailto:campusconnect@uw.edu">campusconnect@uw.edu</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

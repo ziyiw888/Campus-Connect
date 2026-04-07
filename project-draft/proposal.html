@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="author" content="Ziyi Wang, Gaal Jaylaani, Kiera Chaussee">
+    <meta name="description" content="Project proposal for CampusConnect, a class-based peer-connection web app.">
+    <title>Project Proposal: CampusConnect</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<body class="page-proposal">
+    <header>
+        <h1>Project Proposal: CampusConnect</h1>
+    </header>
+
+
+
+    <section class="purpleborder" id="problem">
+        <h2>Problem Description</h2>
+            <p>
+                Why is it harder for students to build friendships in a classroom environment when seeking higher education? “For me, the take home message of Stadtfeld et al.'s research is the need for us to create opportunities and environments that facilitate the emergence of densely knit social networks - networks that can help students to achieve their full academic potential and help keep others from failing in their academic career (that is, “falling through the network”). These opportunities and environments need to be intentionally built into the fabric of the university setting, both inside and outside the classroom.” Schmidt (2020) emphasizes the role of classroom friendships in supporting student success. The difference in academic support in grade school and higher education is night/day and although we do get more advising support the social systems isn't the same. We were all in the same building for the same hours 5 days a week during grade school which made it easier to make friends and have these support systems in early education but then it starts to faint. 
+                The classes we take now are a lot different than in grade school. Class sizes are much bigger, and we are only in class for an hour or two focused on lectures because college is fast paced and a lot more rigorous. We all have different schedules, some people rarely have to come to campus while others are on campus all day. Our social lives are built more over the internet now instead of real life connections because we all have a lot going on at such a fast pace that we do not always have the capacity to sit around with other people and build those connections from the ground up. "Friendships presented opportunities to ask questions, receive feedback, and arrange study meetups with friends, all of which facilitate self-regulated learning behaviours." (Picton et al., 2017). Picton highlights the importance of friendships in the education scene and we want to build CampusConnect to make this easier and enchance users undergraduate expierence. 
+                Previous attempts to solve this problem are people making classroom discords, canvas cold messaging, exchanging social media in class, and other uncomfortable approaches. The biggest way currently to make friends on campus is through RSOs which doesnt transition into specific classroom relationships as these are people on the same campus not in the same classes.
+            </p>
+    </section>
+
+    <section class="purpleborder" id="app">
+        <h2>Proposed Application Description</h2>
+
+        <p>
+            <strong>CampusConnect</strong> is an interactive, course-based peer social networking application for university students. Its primary users are students who want to find study partners and build supportive friendships related to their courses. Instead of relying on disorganized information on various websites, students can create profiles, filling in their courses, availability, and optional preferences (learning style, goals, interests, and an "About Me" section). The application aims to reduce social barriers and information asymmetry by simplifying the process of finding like-minded peers and taking concrete next steps (such as requesting a connection or joining a study group).
+        </p>
+        <p>
+            When designing the application, we consider the impact on minority groups. Potential positive impacts include making it easier for students who feel isolated or unfamiliar with classroom culture (such as international students, first-generation college students, transfer students, and students with disabilities) to find supportive communities. However, displaying personal information may also carry some risks, such as bias, harassment, or exclusion. To mitigate harm, sensitive information fields will be made optional, users will have control over what is displayed in their profiles, and the system will include blocking/reporting features.
+        </p>
+
+        <section id="walkthrough">
+            <h3>Application Walkthrough (Interactive Features)</h3>
+            <p>
+                CampusConnect is a data-driven application centered around <strong>user-generated data</strong> (personal profiles, course lists, social connections, and learning activities). The application will include at least three meaningful interactive features (beyond just viewing/navigation functions):
+            </p>
+
+            <ul>
+                <li> 
+                    <strong>Feature 1 — Profile creation and editing (data collection):</strong>
+                    Users fill out a sign-up form to create a profile (classes, availability, study goals, optional interests/photos)
+                    and can update it later. Submitting the form creates/updates stored profile data and changes what the user sees.
+                </li>
+
+                <li>
+                    <strong>Feature 2 — Class-based matching + accept/decline connections (data organization + modification):</strong>
+                    Users select a class and filter matches (e.g., by shared availability or study style). Users can send connection
+                    requests; the other user can accept/decline, which updates both users’ connection lists and their feeds.
+                </li>
+
+                <li>
+                    <strong>Feature 3 — Study session posts with RSVP (small but meaningful):</strong>
+                    Users can create a study session post (class, time, location/online) and others can RSVP. RSVP counts and session
+                    lists update dynamically, helping students actually coordinate rather than only browse.
+                </li>
+                <li>
+                    <strong>Persistence:</strong>
+                    Profiles, class selections, connection status (pending/accepted), and study session posts/RSVPs will persist across
+                    page loads and devices once we integrate the course database solution. Early prototypes may use local storage and then swtich to database later.
+                </li>
+            </ul>
+
+            <p>
+                By providing students with a structured workflow (creating a profile → finding classmates in specific courses → making connections → coordinating study groups), CampusConnect helps build supportive networks outside the classroom and makes it easier for students to translate shared classroom experiences into genuine connections.
+            </p>
+        </section>
+    </section>
+
+    <section class="purpleborder" id="references">
+        <h2>References</h2>
+        <p>
+            Schmidt, S. J. (2020). <em>The importance of friendships for academic success</em>.
+            <em>Journal of Food Science Education</em>
+            <a href="https://doi.org/10.1111/1541-4329.12176" target="_blank">
+            https://doi.org/10.1111/1541-4329.12176</a>
+        </p>
+
+        <p>
+            Picton, C., Kahu, E., &amp; Nelson, K. (2017). <em>Friendship supported learning -the role of friendships in first-year students' university experiences</em>.
+            <a href="https://unistars.org/papers/STARS2017/08A.pdf" target="_blank">https://unistars.org/papers/STARS2017/08A.pdf</a>
+        </p>
+
+    </section>
+</body>
+</html>
